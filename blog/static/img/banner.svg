@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0b1220"></stop>
+      <stop offset="100%" stop-color="#0e172a"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="600" fill="url(#g)"></rect>
+  <g opacity="0.6">
+    <circle cx="200" cy="120" r="2" fill="#66b2ff"></circle>
+    <circle cx="320" cy="200" r="2" fill="#66b2ff"></circle>
+    <circle cx="980" cy="160" r="2" fill="#66b2ff"></circle>
+    <circle cx="1400" cy="100" r="2" fill="#66b2ff"></circle>
+  </g>
+  <path d="M200 300 C400 250, 800 350, 1200 290" stroke="#66b2ff" stroke-width="3" fill="none" opacity=".4"></path>
+  <g transform="translate(400,260)">
+    <path d="M0 10 L140 -5 L260 5 L140 20 Z" fill="#66b2ff"></path>
+    <path d="M50 20 l20 20 l-30 0 z" fill="#66b2ff"></path>
+  </g>
+  <text x="80" y="480" fill="#e8edf7" font-size="56" font-family="Segoe UI, Roboto" font-weight="700">Blog Aeronáutico</text>
+  <text x="80" y="520" fill="#a8b1c7" font-size="24" font-family="Segoe UI, Roboto">Decole no conhecimento</text>
+</svg>

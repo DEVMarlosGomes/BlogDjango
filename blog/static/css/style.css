@@ -1,0 +1,65 @@
+:root {
+  --bg: #0b1220;
+  --card: #121a2b;
+  --text: #e8edf7;
+  --muted: #a8b1c7;
+  --accent: #66b2ff;
+  --accent-2: #4f8ed6;
+  --border: #24304a;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+
+.container { width: min(1100px, 92%); margin: 0 auto; }
+
+/* Header / Nav */
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(11,18,32,0.85); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 0; }
+.brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--text); font-weight: 700; }
+.logo { width: 34px; height: 34px; }
+nav a { color: var(--text); text-decoration: none; margin: 0 .5rem; opacity: .9; }
+nav a:hover { color: var(--accent); }
+.dropdown { position: relative; display: inline-block; }
+.dropbtn { background: transparent; border: 1px solid var(--border); color: var(--text); padding: .5rem .75rem; border-radius: 10px; cursor: pointer; }
+.dropdown-content { display: none; position: absolute; background: var(--card); min-width: 220px; box-shadow: 0 6px 24px rgba(0,0,0,.35); padding: .5rem; border-radius: 12px; border: 1px solid var(--border); }
+.dropdown:hover .dropdown-content { display: block; }
+.dropdown-content a, .dropdown-content span { display: block; padding: .4rem .6rem; color: var(--text); text-decoration: none; border-radius: 8px; }
+.dropdown-content a:hover { background: #1a2540; }
+
+.search { display:flex; gap:.4rem; }
+.search input { background: var(--card); border: 1px solid var(--border); color: var(--text); padding: .5rem .6rem; border-radius: 10px; outline: none; }
+.search button { background: var(--accent); border: none; color: #001228; padding: .5rem .8rem; border-radius: 10px; cursor: pointer; font-weight: 700; }
+.search button:hover { background: var(--accent-2); }
+
+/* Hero */
+.hero { position: relative; border: 1px solid var(--border); border-radius: 18px; overflow: hidden; margin: 1rem 0 1.5rem; }
+.hero-img { width: 100%; display: block; }
+.hero-text { position: absolute; inset: auto 0 0 0; padding: 1.5rem; background: linear-gradient(to top, rgba(11,18,32,.9), rgba(11,18,32,0)); }
+.hero-text h1 { margin: 0 0 .4rem; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.hero-text p { margin: 0; color: var(--muted); }
+
+/* Grid Cards */
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-bottom: 1.5rem; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.card img { width: 100%; height: 180px; object-fit: cover; background: #0e172a; }
+.card.small img { height: 120px; }
+.card-body { padding: .9rem; }
+.card-body h3, .card-body h4 { margin: .2rem 0 .4rem; }
+.muted { color: var(--muted); }
+
+/* Post */
+.post-cover { width: 100%; border-radius: 16px; border: 1px solid var(--border); margin: .5rem 0 1rem; }
+.post-content { line-height: 1.7; }
+
+/* Forms */
+.form { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1rem; }
+.form-group { display: grid; gap: .4rem; margin-bottom: .8rem; }
+.form input, .form textarea { width: 100%; background: #0e172a; border: 1px solid var(--border); color: var(--text); padding: .6rem .7rem; border-radius: 10px; }
+.form button { background: var(--accent); border: none; color: #001228; padding: .65rem .9rem; border-radius: 10px; cursor: pointer; font-weight: 700; }
+
+/* Footer */
+.site-footer { margin-top: 2rem; border-top: 1px solid var(--border); }
+.footer-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); padding: 1rem 0; }
+.copy { color: var(--muted); text-align: center; padding: .8rem 0 1.2rem; }

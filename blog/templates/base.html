@@ -1,0 +1,68 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{% block title %}Blog Aeronáutico{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <script defer src="{% static 'js/main.js' %}"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="{% url 'home' %}">
+        <img src="{% static 'img/logo.svg' %}" alt="Logo" class="logo">
+        <span>Blog Aeronáutico</span>
+      </a>
+      <nav>
+        <a href="{% url 'home' %}">Início</a>
+        <a href="{% url 'about' %}">Sobre</a>
+        <a href="{% url 'contact' %}">Contato</a>
+        <div class="dropdown">
+          <button class="dropbtn">Categorias ▾</button>
+          <div class="dropdown-content">
+            {% for c in menu_categories %}
+              <a href="{% url 'category_list' c.slug %}">{{ c.name }}</a>
+            {% empty %}
+              <span class="muted">Sem categorias</span>
+            {% endfor %}
+          </div>
+        </div>
+      </nav>
+      <form class="search" action="{% url 'search' %}" method="get">
+        <input name="q" type="search" placeholder="Buscar voos, aeronaves..." value="{{ request.GET.q|default:'' }}">
+        <button type="submit">Buscar</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Sobre</h4>
+        <p>Blog dedicado à aviação: notícias, curiosidades e análises de aeronaves e operações aéreas.</p>
+      </div>
+      <div>
+        <h4>Recentes</h4>
+        <ul class="list-unstyled">
+          {% for p in recent_posts %}
+            <li><a href="{% url 'post_detail' p.slug %}">{{ p.title }}</a></li>
+          {% empty %}
+            <li class="muted">Sem posts ainda</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p>Use o formulário na página de contato para falar conosco.</p>
+      </div>
+    </div>
+    <div class="container copy">© {{ now|date:"Y" }} Blog Aeronáutico</div>
+  </footer>
+</body>
+</html>

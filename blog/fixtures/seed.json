@@ -1,0 +1,130 @@
+[
+  {
+    "model": "blog.category",
+    "pk": 1,
+    "fields": {
+      "name": "Aeronaves Comerciais",
+      "slug": "aeronaves-comerciais"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 2,
+    "fields": {
+      "name": "Aviação Militar",
+      "slug": "aviacao-militar"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 3,
+    "fields": {
+      "name": "Tecnologia e Manutenção",
+      "slug": "tecnologia-e-manutencao"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 4,
+    "fields": {
+      "name": "Histórias de Voo",
+      "slug": "historias-de-voo"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 1,
+    "fields": {
+      "title": "O futuro da aviação comercial",
+      "slug": "o-futuro-da-aviacao-comercial",
+      "excerpt": "Novas tecnologias e aeronaves mais eficientes estão moldando o futuro da aviação comercial.",
+      "content": "A aviação comercial está passando por um período de transformação. Aeronaves como o Airbus A321XLR e o Boeing 777X prometem voos mais longos, econômicos e confortáveis. Além disso, combustíveis sustentáveis e motores híbridos começam a ganhar espaço, ajudando a reduzir a pegada de carbono do setor.\n\nEmpresas também estão investindo em aeronaves elétricas para rotas regionais, trazendo novas possibilidades para a conectividade aérea.",
+      "category": 1,
+      "cover": "img/airliner.svg",
+      "published": true,
+      "featured": true,
+      "created_at": "2025-08-01T10:00:00Z",
+      "updated_at": "2025-08-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 2,
+    "fields": {
+      "title": "Caças de quinta geração: o poder do F-35 Lightning II",
+      "slug": "cacas-de-quinta-geracao-o-poder-do-f-35-lightning-ii",
+      "excerpt": "O F-35 é um caça multifunção furtivo que redefine as capacidades da aviação militar moderna.",
+      "content": "O Lockheed Martin F-35 Lightning II é considerado um dos caças mais avançados do mundo. Com tecnologia stealth, sensores integrados e capacidade de operar em múltiplos cenários, ele oferece superioridade aérea incomparável.\n\nSua versatilidade permite operações de ataque ao solo, guerra eletrônica e reconhecimento, tornando-o um ativo fundamental para forças aéreas que buscam manter a supremacia nos céus.",
+      "category": 2,
+      "cover": "img/fighter.svg",
+      "published": true,
+      "featured": true,
+      "created_at": "2025-08-02T14:30:00Z",
+      "updated_at": "2025-08-02T14:30:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 3,
+    "fields": {
+      "title": "Como funciona a manutenção de um avião comercial",
+      "slug": "como-funciona-a-manutencao-de-um-aviao-comercial",
+      "excerpt": "Entenda o rigoroso processo de manutenção que mantém as aeronaves seguras para voar.",
+      "content": "A manutenção de aeronaves é dividida em diferentes níveis, conhecidos como checks (A, B, C e D). O check A, por exemplo, ocorre a cada poucas semanas, enquanto o check D pode levar semanas e desmontar praticamente toda a aeronave.\n\nEngenheiros e técnicos especializados inspecionam motores, sistemas hidráulicos, aviônicos e estruturas, garantindo que tudo esteja dentro dos padrões de segurança da aviação civil.",
+      "category": 3,
+      "cover": "img/banner.svg",
+      "published": true,
+      "featured": false,
+      "created_at": "2025-08-03T09:15:00Z",
+      "updated_at": "2025-08-03T09:15:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 4,
+    "fields": {
+      "title": "A história do Concorde: o avião supersônico",
+      "slug": "a-historia-do-concorde-o-aviao-supersonico",
+      "excerpt": "O Concorde marcou época com seus voos supersônicos entre continentes.",
+      "content": "Lançado na década de 1970, o Concorde foi fruto de uma parceria entre o Reino Unido e a França. Capaz de cruzar o Atlântico em menos de 3 horas, era um símbolo de luxo e velocidade.\n\nApesar de seu sucesso técnico, o alto custo operacional e as preocupações ambientais levaram ao fim de suas operações em 2003, mas seu legado ainda inspira engenheiros e entusiastas.",
+      "category": 4,
+      "cover": "img/airplane.svg",
+      "published": true,
+      "featured": false,
+      "created_at": "2025-08-04T16:45:00Z",
+      "updated_at": "2025-08-04T16:45:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 5,
+    "fields": {
+      "title": "Motores a jato: o coração das aeronaves modernas",
+      "slug": "motores-a-jato-o-coracao-das-aeronaves-modernas",
+      "excerpt": "Saiba como funcionam os motores que impulsionam aviões comerciais e militares.",
+      "content": "Os motores a jato funcionam comprimindo ar, misturando-o com combustível e queimando essa mistura para gerar empuxo. Existem diferentes tipos, como turbojatos, turbofans, turboélices e ramjets.\n\nA eficiência e potência desses motores são essenciais para o desempenho e alcance das aeronaves, sendo constantemente aprimorados por fabricantes como Rolls-Royce, GE e Pratt & Whitney.",
+      "category": 3,
+      "cover": "img/helicopter.svg",
+      "published": true,
+      "featured": false,
+      "created_at": "2025-08-05T11:20:00Z",
+      "updated_at": "2025-08-05T11:20:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 6,
+    "fields": {
+      "title": "Primeiro voo solo: um marco inesquecível",
+      "slug": "primeiro-voo-solo-um-marco-inesquecivel",
+      "excerpt": "O primeiro voo solo é um momento emocionante na vida de qualquer piloto.",
+      "content": "Após horas de treinamento com instrutores, o aluno-piloto finalmente realiza seu primeiro voo solo. Esse momento é cercado de emoção, nervosismo e realização pessoal.\n\nÉ comum que escolas de aviação celebrem esse evento com tradições especiais, como cortar a camisa do piloto ou jogar água nele na pista.",
+      "category": 4,
+      "cover": "img/airliner.svg",
+      "published": true,
+      "featured": false,
+      "created_at": "2025-08-06T15:55:00Z",
+      "updated_at": "2025-08-06T15:55:00Z"
+    }
+  }
+]

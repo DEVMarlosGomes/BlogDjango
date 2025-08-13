@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block title %}{{ post.title }} — Blog Aeronáutico{% endblock %}
+{% block content %}
+<article class="post">
+  <img class="post-cover" src="{% static post.cover %}" alt="{{ post.title }}">
+  <h1>{{ post.title }}</h1>
+  <p class="muted">Categoria: 
+    {% if post.category %}<a href="{% url 'category_list' post.category.slug %}">{{ post.category.name }}</a>{% else %}Sem categoria{% endif %} • 
+    Publicado em {{ post.created_at|date:"d/m/Y H:i" }}
+  </p>
+  <div class="post-content">
+    {{ post.content|linebreaks }}
+  </div>
+</article>
+
+<h3>Relacionados</h3>
+<div class="grid">
+  {% for p in relacionados %}
+    <article class="card small">
+      <a href="{% url 'post_detail' p.slug %}">
+        <img src="{% static p.cover %}" alt="{{ p.title }}">
+        <div class="card-body">
+          <h4>{{ p.title }}</h4>
+        </div>
+      </a>
+    </article>
+  {% empty %}
+    <p class="muted">Sem relacionados.</p>
+  {% endfor %}
+</div>
+{% endblock %}

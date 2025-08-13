@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Busca — Blog Aeronáutico{% endblock %}
+{% block content %}
+<h1>Resultados da busca</h1>
+{% if q %}
+  <p class="muted">Você buscou por: <strong>{{ q }}</strong></p>
+  <div class="grid">
+  {% for p in results %}
+    <article class="card">
+      <a href="{% url 'post_detail' p.slug %}">
+        <img src="{% static p.cover %}" alt="{{ p.title }}">
+        <div class="card-body">
+          <h3>{{ p.title }}</h3>
+          <p class="muted">{{ p.excerpt }}</p>
+        </div>
+      </a>
+    </article>
+  {% empty %}
+    <p class="muted">Nenhum resultado encontrado.</p>
+  {% endfor %}
+  </div>
+{% else %}
+  <p class="muted">Digite um termo de busca no topo.</p>
+{% endif %}
+{% endblock %}

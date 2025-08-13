@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Início — Blog Aeronáutico{% endblock %}
+{% block content %}
+
+<section class="hero">
+  <img src="{% static 'img/banner.svg' %}" alt="Banner Aviação" class="hero-img">
+  <div class="hero-text">
+    <h1>Decole no conhecimento</h1>
+    <p>Notícias, histórias e tecnologia do mundo da aviação.</p>
+  </div>
+</section>
+
+<h2>Destaques</h2>
+<div class="grid">
+  {% for p in destaque %}
+    <article class="card">
+      <a href="{% url 'post_detail' p.slug %}">
+        <img src="{% static p.cover %}" alt="{{ p.title }}">
+        <div class="card-body">
+          <h3>{{ p.title }}</h3>
+          <p class="muted">{{ p.excerpt }}</p>
+        </div>
+      </a>
+    </article>
+  {% empty %}
+    <p class="muted">Nenhum destaque por enquanto.</p>
+  {% endfor %}
+</div>
+
+<h2>Mais recentes</h2>
+<div class="grid">
+  {% for p in posts %}
+    <article class="card">
+      <a href="{% url 'post_detail' p.slug %}">
+        <img src="{% static p.cover %}" alt="{{ p.title }}">
+        <div class="card-body">
+          <h3>{{ p.title }}</h3>
+          <p class="muted">{{ p.excerpt }}</p>
+        </div>
+      </a>
+    </article>
+  {% empty %}
+    <p class="muted">Sem posts ainda.</p>
+  {% endfor %}
+</div>
+{% endblock %}
